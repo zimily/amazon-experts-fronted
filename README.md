@@ -14,7 +14,10 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the following URLs in your browser:
+
+- User site: [http://localhost:3000/](http://localhost:3000/)
+- Admin login: [http://localhost:3000/admin/login](http://localhost:3000/admin/login)
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
